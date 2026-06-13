@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\bus\\answermanagerbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\bus\\answermanagerbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Resources.Designer.cs",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\Properties\\Resources.Designer.cs",
+              "RelativeDocumentMoniker": "WordQuest\\Properties\\Resources.Designer.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\Properties\\Resources.Designer.cs",
+              "RelativeToolTip": "WordQuest\\Properties\\Resources.Designer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:22:24.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnswerManagerBUS.cs",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\BUS\\AnswerManagerBUS.cs",
+              "RelativeDocumentMoniker": "WordQuest\\BUS\\AnswerManagerBUS.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\BUS\\AnswerManagerBUS.cs",
+              "RelativeToolTip": "WordQuest\\BUS\\AnswerManagerBUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:22:21.1Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\gui\\frmtopics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\gui\\frmtopics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\gui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\gui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\gui\\frmlevels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\gui\\frmlevels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\gui\\frmleaderboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\gui\\frmleaderboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\gui\\frmimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\gui\\frmimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\gui\\frmgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\gui\\frmgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\gui\\frmadmintopics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\gui\\frmadmintopics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\gui\\frmadminrules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\gui\\frmadminrules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\gui\\frmadminplayers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\gui\\frmadminplayers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\gui\\frmadminmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\gui\\frmadminmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\gui\\frmadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\gui\\frmadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|d:\\wordquest_1 - \u0111ang l\u00E0m\\wordquest\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C49E057-AEDF-2B04-CD9E-4B300BF346A2}|WordQuest\\WordQuest.csproj|solutionrelative:wordquest\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmTopics.cs [Design]",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmTopics.cs",
+              "RelativeDocumentMoniker": "WordQuest\\GUI\\frmTopics.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmTopics.cs [Design]*",
+              "RelativeToolTip": "WordQuest\\GUI\\frmTopics.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:10:04.375Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmLogin.cs [Design]",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmLogin.cs",
+              "RelativeDocumentMoniker": "WordQuest\\GUI\\frmLogin.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmLogin.cs [Design]",
+              "RelativeToolTip": "WordQuest\\GUI\\frmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:09:58.998Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmLevels.cs [Design]",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmLevels.cs",
+              "RelativeDocumentMoniker": "WordQuest\\GUI\\frmLevels.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmLevels.cs [Design]",
+              "RelativeToolTip": "WordQuest\\GUI\\frmLevels.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:09:54.544Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmLeaderboard.cs [Design]",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmLeaderboard.cs",
+              "RelativeDocumentMoniker": "WordQuest\\GUI\\frmLeaderboard.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmLeaderboard.cs [Design]",
+              "RelativeToolTip": "WordQuest\\GUI\\frmLeaderboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:09:52.29Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmImage.cs [Design]",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmImage.cs",
+              "RelativeDocumentMoniker": "WordQuest\\GUI\\frmImage.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmImage.cs [Design]",
+              "RelativeToolTip": "WordQuest\\GUI\\frmImage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:09:49.873Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmGame.cs [Design]",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmGame.cs",
+              "RelativeDocumentMoniker": "WordQuest\\GUI\\frmGame.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmGame.cs [Design]",
+              "RelativeToolTip": "WordQuest\\GUI\\frmGame.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:09:47.59Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmAdminTopics.cs [Design]",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmAdminTopics.cs",
+              "RelativeDocumentMoniker": "WordQuest\\GUI\\frmAdminTopics.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmAdminTopics.cs [Design]",
+              "RelativeToolTip": "WordQuest\\GUI\\frmAdminTopics.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:09:45.211Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmAdminRules.cs [Design]",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmAdminRules.cs",
+              "RelativeDocumentMoniker": "WordQuest\\GUI\\frmAdminRules.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmAdminRules.cs [Design]",
+              "RelativeToolTip": "WordQuest\\GUI\\frmAdminRules.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:09:40.278Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmAdminPlayers.cs [Design]",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmAdminPlayers.cs",
+              "RelativeDocumentMoniker": "WordQuest\\GUI\\frmAdminPlayers.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmAdminPlayers.cs [Design]",
+              "RelativeToolTip": "WordQuest\\GUI\\frmAdminPlayers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:09:37.139Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmAdminMenu.cs [Design]",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmAdminMenu.cs",
+              "RelativeDocumentMoniker": "WordQuest\\GUI\\frmAdminMenu.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmAdminMenu.cs [Design]",
+              "RelativeToolTip": "WordQuest\\GUI\\frmAdminMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:09:35.082Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmAdmin.cs [Design]",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmAdmin.cs",
+              "RelativeDocumentMoniker": "WordQuest\\GUI\\frmAdmin.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\GUI\\frmAdmin.cs [Design]",
+              "RelativeToolTip": "WordQuest\\GUI\\frmAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:09:16.718Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\appsettings.json",
+              "RelativeDocumentMoniker": "WordQuest\\appsettings.json",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\appsettings.json",
+              "RelativeToolTip": "WordQuest\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-13T08:08:01.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\Program.cs",
+              "RelativeDocumentMoniker": "WordQuest\\Program.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\Program.cs*",
+              "RelativeToolTip": "WordQuest\\Program.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:07:30.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppConfig.cs",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\AppConfig.cs",
+              "RelativeDocumentMoniker": "WordQuest\\AppConfig.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\AppConfig.cs",
+              "RelativeToolTip": "WordQuest\\AppConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:07:29.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Resources.Designer.cs",
+              "DocumentMoniker": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\Properties\\Resources.Designer.cs",
+              "RelativeDocumentMoniker": "WordQuest\\Properties\\Resources.Designer.cs",
+              "ToolTip": "D:\\WordQuest_1 - \u0111ang l\u00E0m\\WordQuest\\Properties\\Resources.Designer.cs",
+              "RelativeToolTip": "WordQuest\\Properties\\Resources.Designer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:06:30.765Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
